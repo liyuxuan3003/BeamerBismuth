@@ -1,4 +1,4 @@
-\ProvidesClass{standalone-silicon}
+\ProvidesClass{beamer-bismuth}
 
 % -------------------------------- %
 % Load package <etoolbox> : Toolbox for class and package
@@ -7,7 +7,33 @@
 \RequirePackage{xparse} 
 
 % -------------------------------- %
-% Load document class <standalone>
-\LoadClass{standalone}
+% Load document class <ctexbeamer>
+% compress          -> Use small navigation bar
+% aspectratio=169   -> Use 16:9 frame
+\LoadClass[compress,aspectratio=169,noamsthm]{ctexbeamer}
 
 % -------------------------------- %
+% Font Setting
+\setCJKmainfont[AutoFakeSlant]{Noto Serif CJK SC}
+\setCJKsansfont[AutoFakeSlant]{Noto Sans CJK SC}
+\setCJKmonofont[AutoFakeBold,AutoFakeSlant]{FandolFang}
+
+% -------------------------------- %
+\usetheme{Luebeck}
+\useoutertheme{miniframes}
+
+\usecolortheme{seahorse}
+\usecolortheme{orchid}
+
+\usefonttheme[stillsansseriftext]{serif}
+
+\setbeamertemplate{footline}[frame number]
+
+\setbeamertemplate{theorems}[ams style]
+
+\AtBeginSection[]
+{
+	\begin{frame}
+        \tableofcontents[currentsection,hideallsubsections]
+	\end{frame}
+}
