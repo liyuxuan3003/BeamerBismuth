@@ -25,13 +25,6 @@
 \PassOptionsToPackage{hidelinks}{hyperref}
 \RequirePackage{hyperref}
 
-% Show number of chapter and section in PDF Outline
-\hypersetup{bookmarksnumbered=true}
-
-% Set title and author of PDF
-\hypersetup{pdftitle=\@title}
-\hypersetup{pdfauthor=\@author}
-
 % -------------------------------- %
 % Load Package <footmisc> : Set footnote format
 % multiple -> Change continuous footnote mark from "12" to "1,2"
