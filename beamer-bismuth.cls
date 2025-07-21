@@ -20,6 +20,8 @@
 \setCJKmonofont[AutoFakeBold,AutoFakeSlant]{FandolFang}
 
 % -------------------------------- %
+\setlength{\parskip}{6pt}
+
 \usetheme{Luebeck}
 \useoutertheme{miniframes}
 
@@ -30,7 +32,7 @@
 
 \setbeamertemplate{footline}[frame number]
 
-\setbeamertemplate{theorems}[ams style]
+\setbeamertemplate{caption}[numbered]
 
 \AtBeginSection[]
 {
