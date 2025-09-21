@@ -7,17 +7,44 @@
 \RequirePackage{xparse} 
 
 % -------------------------------- %
+% Load package <kvoptions> : Process key value options
+\RequirePackage{kvoptions}
+% Define kvoptions prefix
+\SetupKeyvalOptions{family=bismuth,prefix=bismuth@}
+% Define key
+\DeclareStringOption[zh-cn]{language}
+\DeclareBoolOption[false]{indent}
+% Process key
+\ProcessKeyvalOptions{bismuth}
+
+% -------------------------------- %
 % Load document class <ctexbeamer>
 % compress          -> Use small navigation bar
 % aspectratio=169   -> Use 16:9 frame
 % noamsthm			-> Disable beamer theorem
-\LoadClass[compress,aspectratio=169,noamsthm]{ctexbeamer}
+\ifdefstring{\bismuth@language}{zh-cn}%
+{%
+    \LoadClass[compress,aspectratio=169,noamsthm]{ctexbeamer}%
+}%
+
+% Load document class <beamer>
+% compress          -> Use small navigation bar
+% aspectratio=169   -> Use 16:9 frame
+% noamsthm			-> Disable beamer theorem
+\ifdefstring{\bismuth@language}{en-us}%
+{%
+    \LoadClass[compress,aspectratio=169,noamsthm]{en-us}%
+}%
 
 % -------------------------------- %
 % Font Setting
-\setCJKmainfont[AutoFakeSlant]{Noto Serif CJK SC}
-\setCJKsansfont[AutoFakeSlant]{Noto Sans CJK SC}
-\setCJKmonofont[AutoFakeBold,AutoFakeSlant]{FandolFang}
+% For language=zh-cn
+\ifdefstring{\bismuth@language}{zh-cn}%
+{%
+    \setCJKmainfont[AutoFakeSlant]{Noto Serif CJK SC}%
+    \setCJKsansfont[AutoFakeSlant]{Noto Sans CJK SC}%
+    \setCJKmonofont[AutoFakeBold,AutoFakeSlant]{FandolFang}%
+}{}%
 
 % -------------------------------- %
 % Load Package <hyperref> : Hyperlinks for ref/cite/toc
@@ -31,7 +58,7 @@
 \PassOptionsToPackage{multiple}{footmisc}
 \RequirePackage{footmisc}
 % Disable indent of footnote
-\setlength{\footnotemargin}{0.0pt}
+\ifbool{bismuth@indent}{}{\setlength{\footnotemargin}{0.0pt}}
 
 % -------------------------------- %
 % Add spaces between pargraphs
