@@ -33,7 +33,7 @@
 % noamsthm			-> Disable beamer theorem
 \ifdefstring{\bismuth@language}{en-us}%
 {%
-    \LoadClass[compress,aspectratio=169,noamsthm]{en-us}%
+    \LoadClass[compress,aspectratio=169,noamsthm]{beamer}%
 }%
 
 % -------------------------------- %
