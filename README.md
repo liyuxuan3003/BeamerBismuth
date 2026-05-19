@@ -4,6 +4,7 @@ BeamerBismuth提供了一个适用于幻灯片制作的文档类`beamer-bismuth`
 
 BeamerBismuth的命名遵守"功能+同首字母元素名"的规则，Bismuth为第83号元素铋（Bi）。
 
+BeamerBismuth是LumosLaTeX计划的一部分：https://github.com/liyuxuan3003/LumosLaTeX
 若需要完整的模板工程，参见BeamerBismuthTemplate：https://github.com/liyuxuan3003/BeamerBismuthTemplate
 
 推荐搭配Minimus使用：https://github.com/liyuxuan3003/Minimus
