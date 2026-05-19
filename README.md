@@ -28,19 +28,19 @@ BeamerBismuth的命名遵守"功能+同首字母元素名"的规则，Bismuth为
 
 ## 引入方式
 
-BeamerBismuth以Git子模块形式引入项目：
+BeamerBismuth以Git子模块形式引入项目
 
 ```bash
 git submodule add git@github.com:liyuxuan3003/BeamerBismuth.git beamer-bismuth
 ```
 
-在主文件顶层指定输入路径：
+在主文件顶层指定输入路径
 
 ```latex
 \makeatletter\def\input@path{{beamer-bismuth}}\makeatother
 ```
 
-使用文档类：
+使用文档类
 
 ```latex
 \documentclass{beamer-bismuth}
