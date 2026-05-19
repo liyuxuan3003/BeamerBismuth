@@ -1,6 +1,6 @@
 # BeamerBismuth
 
-基于`ctexbeamer`（中文）和`beamer`（英文）的幻灯片文档类。
+BeamerBismuth提供了一个适用于幻灯片制作的文档类`beamer-bismuth`，以Git子模块方式引入，基于`ctexbeamer`和`beamer`。
 
 BeamerBismuth的命名遵守"功能+同首字母元素名"的规则，Bismuth为第83号元素铋（Bi）。
 
@@ -10,14 +10,14 @@ BeamerBismuth的命名遵守"功能+同首字母元素名"的规则，Bismuth为
 
 ## 主要特点
 
-- 灵活地在`ctexbeamer`和`beamer`间进行中英文切换，使用Noto Serif、Noto Sans、FandolFang的开源中文字体。
-- 16:9宽屏比例，紧凑导航栏。
-- Luebeck主题搭配seahorse色彩，miniframes顶栏导航。
-- 数学和标题使用衬线字体，正文保持无衬线。
-- 每个`\section`和`\subsection`前自动插入标题页。
-- 导航栏右侧显示当前帧/总帧数。
+- 灵活地在`ctexbeamer`和`beamer`间进行中英文切换。
+- 使用Noto Serif、Noto Sans、FandolFang的开源中文字体。
+- 16:9宽屏比例，使用Luebeck、seahorse、miniframes主题组合。
+- 标题和数学使用衬线字体，正文使用等线字体。
+- 标题前自动插入标题页。
 - 添加段间距，脚注不缩进。
-- 默认加载`hyperref`引入超链接，隐藏链接边框。
+- 图片和表格进行编号。
+- 默认加载`hyperref`引入超链接。
 
 ## 文档选项
 

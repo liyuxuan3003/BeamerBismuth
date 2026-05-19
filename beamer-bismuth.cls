@@ -85,7 +85,7 @@
     \raisebox{1.5pt}{\insertframenumber/\inserttotalframenumber}%
 }%
 
-% Define section pag%e
+% Define section page
 \AtBeginSection[]
 {%
     \begin{frame}%
