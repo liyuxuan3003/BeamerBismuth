@@ -1,12 +1,23 @@
 # BeamerBismuth
 
-基于`ctexbeamer`（中文）和`beamer`（英文）的幻灯片文档类，16:9比例，预配Luebeck主题、seahorse色彩、miniframes导航、章节间自动标题页和帧编号。
+基于`ctexbeamer`（中文）和`beamer`（英文）的幻灯片文档类。
 
 BeamerBismuth的命名遵守"功能+同首字母元素名"的规则，Bismuth为第83号元素铋（Bi）。
 
 若需要完整的模板工程，参见BeamerBismuthTemplate：https://github.com/liyuxuan3003/BeamerBismuthTemplate。
 
 推荐搭配Minimus使用：https://github.com/liyuxuan3003/Minimus。
+
+## 主要特点
+
+- 灵活地在`ctexbeamer`和`beamer`间进行中英文切换，使用Noto Serif、Noto Sans、FandolFang的开源中文字体。
+- 16:9宽屏比例，紧凑导航栏。
+- Luebeck主题搭配seahorse色彩，miniframes顶栏导航。
+- 数学和标题使用衬线字体，正文保持无衬线。
+- 每个`\section`和`\subsection`前自动插入标题页。
+- 导航栏右侧显示当前帧/总帧数。
+- 添加段间距，脚注不缩进。
+- 默认加载`hyperref`引入超链接，隐藏链接边框。
 
 ## 文档选项
 
